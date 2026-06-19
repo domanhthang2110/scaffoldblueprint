@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "scaffoldblueprint:scaffolding_blueprint"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "scaffoldblueprint:empty_scaffolding_blueprint"
+  }
+}

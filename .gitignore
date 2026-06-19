@@ -1,0 +1,44 @@
+# Gradle caches and build output
+.gradle/
+**/.gradle/
+build/
+**/build/
+out/
+
+# Minecraft development instances
+run/
+**/run/
+runs/
+**/runs/
+
+# IDE metadata
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+bin/
+
+# Java tooling
+hs_err_pid*
+replay_pid*
+*.hprof
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.local
+
+# Codex and agent workspace metadata
+.agents/
+.codex/
+

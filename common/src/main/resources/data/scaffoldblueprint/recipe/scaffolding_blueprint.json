@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "minecraft:scaffolding"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "PSP",
+    "PRP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "scaffoldblueprint:empty_scaffolding_blueprint"
+  }
+}

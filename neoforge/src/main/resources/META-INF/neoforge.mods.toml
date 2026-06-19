@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+#issueTrackerURL = ""
+license = "GPL-3.0-only"
+
+[[mods]]
+modId = "scaffoldblueprint"
+version = "${version}"
+displayName = "Scaffolding Blueprint"
+authors = "Yukami"
+logoFile = "assets/scaffoldblueprint/icon.png"
+description = '''
+Pack your scaffolding into a blueprint and place it anywhere!
+'''
+
+[[dependencies.scaffoldblueprint]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.scaffoldblueprint]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.scaffoldblueprint]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.8,)"
+ordering = "AFTER"
+side = "BOTH"

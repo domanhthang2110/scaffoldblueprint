@@ -1,0 +1,39 @@
+name: Build
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Java 21
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: Build
+        run: ./gradlew build
+
+      - name: Upload loader jars
+        uses: actions/upload-artifact@v7
+        with:
+          name: scaffoldblueprint-${{ github.sha }}
+          path: |
+            fabric/build/libs/scaffoldblueprint-fabric-*.jar
+            neoforge/build/libs/scaffoldblueprint-neoforge-*.jar
+            !**/*-sources.jar
+            !**/*-dev-shadow.jar
+          if-no-files-found: error

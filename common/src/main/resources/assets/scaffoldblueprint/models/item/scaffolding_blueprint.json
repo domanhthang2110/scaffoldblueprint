@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "scaffoldblueprint:item/blueprint_filled"
+  }
+}

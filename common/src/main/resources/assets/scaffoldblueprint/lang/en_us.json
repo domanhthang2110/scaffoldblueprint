@@ -1,0 +1,19 @@
+{
+  "item.scaffoldblueprint.empty_scaffolding_blueprint": "Empty Scaffolding Blueprint",
+  "item.scaffoldblueprint.scaffolding_blueprint": "Scaffolding Blueprint",
+  "tooltip.scaffoldblueprint.saved_blocks": "%sx scaffolding blocks",
+  "tooltip.scaffoldblueprint.empty": "Empty blueprint",
+  "tooltip.scaffoldblueprint.filled.preview": "Right-click a block to preview. Right-click air to cancel the preview.",
+  "tooltip.scaffoldblueprint.filled.place": "Shift right-click to place the preview, or place directly without one.",
+  "tooltip.scaffoldblueprint.empty.copy": "Right-click a scaffold structure to copy it.",
+  "tooltip.scaffoldblueprint.empty.retract": "Shift right-click to retract it.",
+  "tooltip.scaffoldblueprint.hold_shift": "Hold Shift for more details",
+  "message.scaffoldblueprint.preview_cancelled": "Cancelled scaffolding preview.",
+  "message.scaffoldblueprint.preview_too_far": "Preview is too far away.",
+  "message.scaffoldblueprint.structure_too_large": "Structure exceeds the blueprint limit of %s blocks.",
+  "message.scaffoldblueprint.obstructed": "Not enough clear space.",
+  "message.scaffoldblueprint.need_scaffolding": "Need %s scaffolding blocks.",
+  "message.scaffoldblueprint.copied": "Copied %s scaffolding blocks.",
+  "message.scaffoldblueprint.retracted": "Retracted %s scaffolding blocks.",
+  "message.scaffoldblueprint.placed": "Placed %s scaffolding blocks."
+}
